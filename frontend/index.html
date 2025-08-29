@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+  <body>
+    <h1>Frontend UI</h1>
+    <p id="data">Loading...</p>
+    <script>
+      fetch("/api")
+        .then((res) => res.text())
+        .then((data) => (document.getElementById("data").innerText = data));
+    </script>
+  </body>
+</html>
+
